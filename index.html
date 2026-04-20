@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supersonic Pilot — makieta strony głównej</title>
+<meta name="description" content="Makieta nowej strony głównej dla supersonicpilot.pl. Propozycja układu pod Shoper RWD.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========================================================== -->
+<!-- TOP BAR: utility nav  — odpowiednik login-bar w Shoperze   -->
+<!-- ========================================================== -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__left">
+      <span class="topbar__meta">Darmowa dostawa od 199 zł · Wysyłka 24h</span>
+    </div>
+    <div class="topbar__right">
+      <a href="#" class="topbar__link">Konto</a>
+      <span class="topbar__sep">·</span>
+      <a href="#" class="topbar__link">Zamówienia</a>
+      <span class="topbar__sep">·</span>
+      <a href="#" class="topbar__link">Kontakt</a>
+    </div>
+  </div>
+</div>
+
+<!-- ========================================================== -->
+<!-- HEADER: logo, nav, search, cart — scripts/header.tpl       -->
+<!-- ========================================================== -->
+<header class="header">
+  <div class="container header__inner">
+    <a href="/" class="logo" aria-label="Supersonic Pilot — strona główna">
+      <span class="logo__mark">SP</span>
+      <span class="logo__text">
+        <span class="logo__title">Supersonic</span>
+        <span class="logo__sub">pilot · wydawnictwo</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Główna nawigacja">
+      <ul class="nav__list">
+        <li class="nav__item nav__item--has-sub">
+          <a href="#" class="nav__link">Supersonic</a>
+          <div class="nav__sub">
+            <a href="#">Książka — miękka + e-book</a>
+            <a href="#">Wersja limitowana</a>
+            <a href="#">Kalendarz, puzzle, merch</a>
+            <a href="#" class="nav__sub-all">Zobacz całą kolekcję →</a>
+          </div>
+        </li>
+        <li class="nav__item nav__item--has-sub">
+          <a href="#" class="nav__link">Inne książki</a>
+          <div class="nav__sub">
+            <a href="#">Historie prawdziwe</a>
+            <a href="#">Nowości</a>
+            <a href="#">Zapowiedzi</a>
+          </div>
+        </li>
+        <li class="nav__item"><a href="#" class="nav__link">Self-Publishing</a></li>
+        <li class="nav__item"><a href="#" class="nav__link">Blog</a></li>
+        <li class="nav__item"><a href="#" class="nav__link">O autorze</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" aria-label="Szukaj">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <a href="#" class="cart-btn" aria-label="Koszyk, 1 produkt">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-btn__count">1</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ========================================================== -->
+<!-- HERO — realizowane przez Custom box + tło w _rwdCustom.less -->
+<!-- ========================================================== -->
+<section class="hero" aria-label="Książka Supersonic Pilot">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+  </div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <span class="eyebrow">Supersonic Pilot · edycja 2026</span>
+      <h1 class="hero__title">
+        14 lat za&nbsp;sterem <span class="hero__title-accent">Su-22</span>.<br>
+        Historia, która nigdy nie&nbsp;trafiła do&nbsp;druku.
+      </h1>
+      <p class="hero__lead">
+        Tomasz Sotowski — pilot wojskowy naddźwiękowca, dziś kapitan Embraera w LOT —
+        opowiada o wszystkim, co przez lata musiało zostać na pasie startowym.
+      </p>
+      <div class="hero__actions">
+        <a href="#kolekcja" class="btn btn--primary">Zamów książkę · od 49,94 zł</a>
+        <a href="#" class="btn btn--ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Pobierz fragment (PDF)
+        </a>
+      </div>
+      <dl class="hero__stats">
+        <div><dt>lat w kabinie</dt><dd>14</dd></div>
+        <div><dt>godzin lotu</dt><dd>2400+</dd></div>
+        <div><dt>patronów medialnych</dt><dd>6</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__product" aria-hidden="true">
+      <div class="book">
+        <div class="book__cover">
+          <span class="book__eyebrow">Wspomnienia pilota</span>
+          <span class="book__title">SUPER<br>SONIC<br>PILOT</span>
+          <span class="book__author">Tomasz Sotowski</span>
+          <span class="book__badge">Su-22 · 1985—1999</span>
+        </div>
+        <div class="book__spine"></div>
+      </div>
+      <div class="hero__tape">BESTSELLER · 3. DODRUK</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== -->
+<!-- TRUST BAR — Custom box z logami patronów (grayscale)        -->
+<!-- ========================================================== -->
+<section class="trust">
+  <div class="container trust__inner">
+    <p class="trust__label">O książce piszą i mówią najważniejsze media lotnicze w Polsce</p>
+    <div class="trust__logos">
+      <span class="trust__logo">dlapilota.pl</span>
+      <span class="trust__logo">Przegląd Lotniczy</span>
+      <span class="trust__logo">Skrzydlata Polska</span>
+      <span class="trust__logo">Muzeum Sił Powietrznych</span>
+      <span class="trust__logo">4. Skrzydło Lotnictwa</span>
+      <span class="trust__logo">Pilskie Muzeum Wojskowe</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== -->
+<!-- KOLEKCJA SUPERSONIC — 3 karty,                              -->
+<!-- realizacja: Recommendations box z ręcznym wyborem produktów -->
+<!-- ========================================================== -->
+<section class="section" id="kolekcja">
+  <div class="container">
+    <header class="section__head">
+      <span class="eyebrow">Kolekcja Supersonic</span>
+      <h2 class="section__title">Jedna historia, trzy sposoby, żeby ją mieć</h2>
+      <p class="section__lead">
+        Wybierz wariant, który pasuje do Twojej półki — od miękkiej oprawy po kolekcjonerską edycję z autografem.
+      </p>
+    </header>
+
+    <div class="cards cards--3">
+
+      <article class="card product-card">
+        <div class="product-card__media product-card__media--paper">
+          <div class="book book--sm">
+            <div class="book__cover book__cover--softcover">
+              <span class="book__title">SUPERSONIC<br>PILOT</span>
+              <span class="book__author">T. Sotowski</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card__body">
+          <span class="product-card__tag">Najczęściej wybierana</span>
+          <h3 class="product-card__title">Książka — miękka oprawa + e-book</h3>
+          <p class="product-card__desc">
+            Wersja czytelnicza: 340 stron + e-book w PDF/EPUB w pakiecie. Idealna na start.
+          </p>
+          <div class="product-card__foot">
+            <span class="price">49,94 <span class="price__currency">zł</span></span>
+            <a href="#" class="btn btn--primary btn--sm">Do koszyka</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product-card card--featured">
+        <div class="product-card__media product-card__media--dark">
+          <div class="book book--sm">
+            <div class="book__cover book__cover--limited">
+              <span class="book__eyebrow">Wersja limitowana</span>
+              <span class="book__title">SUPERSONIC<br>PILOT</span>
+              <span class="book__author">T. Sotowski</span>
+              <span class="book__badge book__badge--gold">001 / 500 · autograf</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card__body">
+          <span class="product-card__tag product-card__tag--gold">Edycja limitowana · 500 sztuk</span>
+          <h3 class="product-card__title">Wersja limitowana z autografem</h3>
+          <p class="product-card__desc">
+            Twarda oprawa, numerowana, ręczny autograf autora, ekskluzywne pocztówki lotnicze w środku.
+          </p>
+          <div class="product-card__foot">
+            <span class="price">79,00 <span class="price__currency">zł</span></span>
+            <a href="#" class="btn btn--primary btn--sm">Do koszyka</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card product-card">
+        <div class="product-card__media product-card__media--cream">
+          <div class="collection-preview" aria-hidden="true">
+            <div class="collection-preview__item collection-preview__item--calendar">2026</div>
+            <div class="collection-preview__item collection-preview__item--puzzle"></div>
+            <div class="collection-preview__item collection-preview__item--book">SP</div>
+          </div>
+        </div>
+        <div class="product-card__body">
+          <span class="product-card__tag">Pakiet kolekcjonera</span>
+          <h3 class="product-card__title">Cała kolekcja — książka, kalendarz, puzzle</h3>
+          <p class="product-card__desc">
+            Książka + kalendarz Su-22 na 2026 + puzzle 1000 elementów. Oszczędzasz 41 zł względem pojedynczego zakupu.
+          </p>
+          <div class="product-card__foot">
+            <span class="price">
+              <span class="price__old">191,94 zł</span>
+              149,00 <span class="price__currency">zł</span>
+            </span>
+            <a href="#" class="btn btn--primary btn--sm">Do koszyka</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== -->
+<!-- INNE KSIĄŻKI — Bestsellers box z filtrem po kategorii      -->
+<!-- ========================================================== -->
+<section class="section section--alt">
+  <div class="container">
+    <header class="section__head section__head--split">
+      <div>
+        <span class="eyebrow">Inne książki</span>
+        <h2 class="section__title">Prawdziwe historie ludzi, którzy robili coś niemożliwego</h2>
+        <p class="section__lead">
+          Nie tylko piloci. Wydajemy historie, których nie da się wymyślić.
+        </p>
+      </div>
+      <a href="#" class="link-arrow">Zobacz wszystkie tytuły →</a>
+    </header>
+
+    <div class="cards cards--4">
+
+      <article class="mini-card">
+        <div class="mini-card__media mini-card__media--1">
+          <div class="book book--xs">
+            <div class="book__cover book__cover--mini" style="--cover-color: #3a4a5c;">
+              <span class="book__mini-title">W cieniu<br>gór</span>
+            </div>
+          </div>
+        </div>
+        <div class="mini-card__body">
+          <span class="mini-card__category">Himalaje · wspomnienia</span>
+          <h3 class="mini-card__title">W cieniu gór</h3>
+          <p class="mini-card__author">Marek Radwański</p>
+          <span class="price price--sm">42,00 zł</span>
+        </div>
+      </article>
+
+      <article class="mini-card">
+        <div class="mini-card__media mini-card__media--2">
+          <div class="book book--xs">
+            <div class="book__cover book__cover--mini" style="--cover-color: #5c3a2e;">
+              <span class="book__mini-title">Ostatni<br>kurs</span>
+            </div>
+          </div>
+        </div>
+        <div class="mini-card__body">
+          <span class="mini-card__category">Marynarka · reportaż</span>
+          <h3 class="mini-card__title">Ostatni kurs</h3>
+          <p class="mini-card__author">Anna Morawiecka</p>
+          <span class="price price--sm">39,00 zł</span>
+        </div>
+      </article>
+
+      <article class="mini-card mini-card--soon">
+        <div class="mini-card__media mini-card__media--3">
+          <div class="book book--xs">
+            <div class="book__cover book__cover--mini" style="--cover-color: #2a2a2a;">
+              <span class="book__mini-title">Kabina<br>nr 7</span>
+            </div>
+          </div>
+          <span class="mini-card__ribbon">Zapowiedź</span>
+        </div>
+        <div class="mini-card__body">
+          <span class="mini-card__category">Lotnictwo cywilne</span>
+          <h3 class="mini-card__title">Kabina nr 7</h3>
+          <p class="mini-card__author">Jan Pawlik</p>
+          <span class="price price--sm">premiera: X 2026</span>
+        </div>
+      </article>
+
+      <article class="mini-card mini-card--soon">
+        <div class="mini-card__media mini-card__media--4">
+          <div class="book book--xs">
+            <div class="book__cover book__cover--mini" style="--cover-color: #4a5c3a;">
+              <span class="book__mini-title">Zielony<br>sektor</span>
+            </div>
+          </div>
+          <span class="mini-card__ribbon">Zapowiedź</span>
+        </div>
+        <div class="mini-card__body">
+          <span class="mini-card__category">Wojsko · historia</span>
+          <h3 class="mini-card__title">Zielony sektor</h3>
+          <p class="mini-card__author">Paweł Górski</p>
+          <span class="price price--sm">premiera: XI 2026</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== -->
+<!-- SELF-PUBLISHING — ciemny kontrastowy blok, Custom box       -->
+<!-- ========================================================== -->
+<section class="sp">
+  <div class="sp__bg" aria-hidden="true"></div>
+  <div class="container sp__inner">
+    <div class="sp__content">
+      <span class="eyebrow eyebrow--light">Self-Publishing</span>
+      <h2 class="sp__title">Masz historię, która zasługuje na&nbsp;druk.</h2>
+      <p class="sp__lead">
+        Od redakcji po dystrybucję. Wiemy, jak zamienić rękopis w książkę,
+        którą ludzie chcą czytać — i przede wszystkim kupować.
+      </p>
+
+      <div class="sp__steps">
+        <div class="sp__step">
+          <span class="sp__step-num">01</span>
+          <h3>Rozmowa i wycena</h3>
+          <p>Opowiadasz, co chcesz wydać. W 48h dostajesz ofertę z pełnym kosztorysem i terminarzem.</p>
+        </div>
+        <div class="sp__step">
+          <span class="sp__step-num">02</span>
+          <h3>Redakcja, skład, druk</h3>
+          <p>Redaktor, korektor, projektant okładki i drukarnia. Ty zatwierdzasz — my pracujemy.</p>
+        </div>
+        <div class="sp__step">
+          <span class="sp__step-num">03</span>
+          <h3>Dystrybucja i sprzedaż</h3>
+          <p>Twoja książka w naszym sklepie, na Allegro, Empiku i w obiegu bibliotecznym. Z pełnym rozliczeniem.</p>
+        </div>
+      </div>
+
+      <div class="sp__cta">
+        <a href="#" class="btn btn--primary">Zobacz jak to działa</a>
+        <a href="#" class="btn btn--outline-light">Poproś o wycenę</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== -->
+<!-- ZA STERAMI (BLOG) — News box                                -->
+<!-- ========================================================== -->
+<section class="section">
+  <div class="container">
+    <header class="section__head section__head--split">
+      <div>
+        <span class="eyebrow">Za sterami</span>
+        <h2 class="section__title">Kulisy latania i&nbsp;kulisy wydawania</h2>
+      </div>
+      <a href="#" class="link-arrow">Wszystkie wpisy →</a>
+    </header>
+
+    <div class="cards cards--3">
+
+      <article class="post-card">
+        <div class="post-card__media post-card__media--1"></div>
+        <div class="post-card__body">
+          <div class="post-card__meta">
+            <span class="post-card__cat">Wspomnienia</span>
+            <time>12 kwietnia 2026</time>
+          </div>
+          <h3 class="post-card__title">Pożegnanie Su-22 — historia, która zostaje w&nbsp;sercu</h3>
+          <p class="post-card__excerpt">
+            O ostatnim locie, który pamięta każdy pilot naddźwiękowca — i dlaczego po nim cisza ma inny smak.
+          </p>
+          <a href="#" class="post-card__link">Czytaj dalej →</a>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-card__media post-card__media--2"></div>
+        <div class="post-card__body">
+          <div class="post-card__meta">
+            <span class="post-card__cat">Kulisy wydania</span>
+            <time>4 kwietnia 2026</time>
+          </div>
+          <h3 class="post-card__title">Na pokładzie słów — jak powstaje Supersonic Pilot</h3>
+          <p class="post-card__excerpt">
+            Od notatek w kalendarzu kabinowym do 340 stron w drukarni. Rozmowa z redaktorką prowadzącą.
+          </p>
+          <a href="#" class="post-card__link">Czytaj dalej →</a>
+        </div>
+      </article>
+
+      <article class="post-card">
+        <div class="post-card__media post-card__media--3"></div>
+        <div class="post-card__body">
+          <div class="post-card__meta">
+            <span class="post-card__cat">Dzień z życia</span>
+            <time>28 marca 2026</time>
+          </div>
+          <h3 class="post-card__title">Dzień z życia pilota — od budzika do pasa startowego</h3>
+          <p class="post-card__excerpt">
+            6:00, check-in, briefing, kokpit. Co naprawdę dzieje się w ciągu 14 godzin przed startem rejsu.
+          </p>
+          <a href="#" class="post-card__link">Czytaj dalej →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== -->
+<!-- NEWSLETTER — Newsletter box                                 -->
+<!-- ========================================================== -->
+<section class="newsletter">
+  <div class="container newsletter__inner">
+    <div class="newsletter__text">
+      <span class="eyebrow eyebrow--light">Newsletter</span>
+      <h2 class="newsletter__title">Wejdź na pokład.</h2>
+      <p class="newsletter__lead">
+        Kulisy wydawania, zapowiedzi, fragmenty przed publikacją i rabaty tylko dla subskrybentów.
+        Bez spamu. Raz na dwa tygodnie.
+      </p>
+    </div>
+    <form class="newsletter__form" onsubmit="event.preventDefault()">
+      <label class="newsletter__field">
+        <span class="sr-only">Twój e-mail</span>
+        <input type="email" placeholder="twoj@adres.pl" required>
+      </label>
+      <button type="submit" class="btn btn--primary">Wejdź na pokład →</button>
+    </form>
+    <p class="newsletter__meta">Zapisując się, akceptujesz naszą <a href="#">politykę prywatności</a>.</p>
+  </div>
+</section>
+
+<!-- ========================================================== -->
+<!-- FOOTER                                                      -->
+<!-- ========================================================== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col footer__col--brand">
+      <a href="/" class="logo logo--footer">
+        <span class="logo__mark">SP</span>
+        <span class="logo__text">
+          <span class="logo__title">Supersonic</span>
+          <span class="logo__sub">pilot · wydawnictwo</span>
+        </span>
+      </a>
+      <p class="footer__tag">Historie, których nie da się wymyślić. Książki drukowane w&nbsp;Polsce.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Sklep</h4>
+      <ul>
+        <li><a href="#">Supersonic</a></li>
+        <li><a href="#">Inne książki</a></li>
+        <li><a href="#">Self-Publishing</a></li>
+        <li><a href="#">Bestsellery</a></li>
+        <li><a href="#">Zapowiedzi</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Wydawnictwo</h4>
+      <ul>
+        <li><a href="#">O autorze</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Kontakt</a></li>
+        <li><a href="#">Współpraca z prasą</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Zakupy</h4>
+      <ul>
+        <li><a href="#">Płatności</a></li>
+        <li><a href="#">Dostawa</a></li>
+        <li><a href="#">Zwroty i reklamacje</a></li>
+        <li><a href="#">Regulamin</a></li>
+        <li><a href="#">Polityka prywatności</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bar">
+    <div class="container footer__bar-inner">
+      <span>© 2026 Supersonic Pilot · Tomasz Sotowski</span>
+      <span class="footer__payments">BLIK · Przelewy24 · PayPal · InPost · DPD</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========================================================== -->
+<!-- STICKY CTA (user.js, pojawia się po 30% scrollu)            -->
+<!-- ========================================================== -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="container sticky-cta__inner">
+    <div class="sticky-cta__info">
+      <span class="sticky-cta__eyebrow">Supersonic Pilot</span>
+      <span class="sticky-cta__price">od <strong>49,94 zł</strong></span>
+    </div>
+    <a href="#kolekcja" class="btn btn--primary btn--sm">Zamów książkę</a>
+  </div>
+</div>
+
+<script>
+  // Sticky CTA — pojawia się po 30% scrollu strony (odpowiednik user.js w Shoperze)
+  (function(){
+    var cta = document.getElementById('stickyCta');
+    function onScroll(){
+      var progress = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+      if (progress > 0.15 && progress < 0.92) cta.classList.add('is-visible');
+      else cta.classList.remove('is-visible');
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+</script>
+
+</body>
+</html>
